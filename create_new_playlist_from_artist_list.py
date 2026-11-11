@@ -7,10 +7,10 @@ from pprint import pprint
 from dotenv import load_dotenv
 
 # ---- SET THESE VARIABLES ----
-ARTIST_SOURCE_FILE = 'artist_lists/treefort_2025_artists.txt'
+ARTIST_SOURCE_FILE = 'artist_lists/frank_brown_internatioanl_songwriters_festival.txt'
 NEW_PLAYLIST_NAME = os.path.splitext(os.path.basename(ARTIST_SOURCE_FILE))[0]
 print(NEW_PLAYLIST_NAME)
-TRACKS_PER_ARTIST = 4
+TRACKS_PER_ARTIST = 5
 # -----------------------------
 
 load_dotenv()
